@@ -1,0 +1,9 @@
+# Cocotb and Verilator build artifacts
+__pycache__/
+sim_build/
+obj_dir/
+*.vcd
+*.fst
+*.xml
+.pytest_cache/
+
