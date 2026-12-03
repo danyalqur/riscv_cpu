@@ -17,4 +17,5 @@ int main(int argc, char** argv) {
     return 0;
 }
 
+// verilator command below
 // verilator --binary -j 0 --trace -Irtl tb/sim_main.cpp tb/alu_tb.sv rtl/alu.sv --top-module alu_tb -o sim_run
