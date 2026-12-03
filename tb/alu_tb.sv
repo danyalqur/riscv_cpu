@@ -53,5 +53,17 @@ module alu_tb();
         // arithmetic right shift test
         a = 32'h8000_1001; b = 32'd2; op = 4'b1001; #10;
         assert (result ==  32'b1110_0000_0000_0000_0000_0100_0000_0000) else $error("arithmetic right shift test failed: %0d >> %0d gave result = %0d",a, b, result);
+    
+        // Stop the simulation
+        $display("All tests passed!");
+        $finish;
+
     end
+
+    // make verilator dump waves to a VCD file
+    initial begin
+        $dumpfile("sim/alu_tb_dump.vcd");
+        $dumpvars(0, alu_tb);
+    end
+    
 endmodule
