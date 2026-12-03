@@ -1,3 +1,5 @@
+`timescale 1ns/1ps
+
 module alu_tb();
     logic [31:0] a, b;
     logic [3:0] op;
