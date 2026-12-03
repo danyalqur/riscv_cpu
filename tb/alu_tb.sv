@@ -67,3 +67,6 @@ module alu_tb();
     end
     
 endmodule
+
+// verilator command: verilator --binary -j 0 --trace -Irtl tb/alu_tb.sv rtl/alu.sv --top-module alu_tb -o sim_run 
+// run command: ./obj_dir/sim_run
