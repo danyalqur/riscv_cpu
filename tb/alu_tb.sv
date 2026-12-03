@@ -11,7 +11,7 @@ module alu_tb();
     // Apply inputs one at a time and test each opcode
     initial begin
         // default test
-        a = 32'd20; b = 32'd10; #10;
+        a = 32'd20; b = 32'd10; op = 4'b1111; #10;
         assert (result == 32'd0) else $error("default test failed: result = %0d", result);
 
         // addition test 
