@@ -24,10 +24,13 @@ This project explores digital design, CPU architecture, RTL verification and mic
 ALU - basic version implemented, basic tests in SystemVerilog and cocotb complete
 
 ## Engineering Notes
-04/12/26 ALU is implemented, cocotb and SystemVerilog testbench is complete and passing. I'm considering bringing in flags V, C, N, Z; but for simplicity's sake this can come later in design. Next steps are detailed below.
+03/12/26 ALU is implemented, cocotb and SystemVerilog testbench is complete and passing. I'm considering bringing in flags V, C, N, Z; but for simplicity's sake this can come later in design. Next steps are detailed below.
 
-# Next steps 
-- Look at setting up a software reference model in Python
-- Look at constrained random testing and reference model based verification and set this up in cocotb testbench
-- Consider directed testing of edge cases if time permits (important for verification)
-- Write RTL for RISC-V Register File
+04/12/26 Next steps that were complete:
+- Look at setting up a software reference model in Python : software reference model set up 
+- Look at constrained random testing and reference model based verification and set this up in cocotb testbench : 1000 test constrained random testing made, ran and passed
+Working on RV32I integer register file next
+
+# Next steps
+- Consider directed testing of edge cases if time permits (important for verification) X
+- Write RTL for RISC-V Register File X
