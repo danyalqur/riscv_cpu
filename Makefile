@@ -5,6 +5,9 @@ TOPLEVEL_LANG ?= verilog
 # Tell Verilator to trace waveforms
 EXTRA_ARGS += --trace --trace-structs
 
+# Runtime waveform file path and name (cocotb 2.0+)
+SIM_ARGS += --dump-file=sim/alu_cocotb_dump.vcd
+
 # Point to your sandbox RTL files
 VERILOG_SOURCES += $(PWD)/rtl/alu.sv
 
