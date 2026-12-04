@@ -11,9 +11,9 @@ always_comb
         4'b0100: result = a ^ b; // Bitwise XOR
         4'b0101: result = ($signed(a) < $signed(b)) ? 32'b1 : 32'b0; // signed less than
         4'b0110: result = (a < b) ? 32'b1 : 32'b0; // unsigned less than
-        4'b0111: result = a << b; // left shift
-        4'b1000: result = a >> b; // right shift
-        4'b1001: result = $signed(a) >>> b; // arithmetic right shift
+        4'b0111: result = a << b[4:0]; // left shift
+        4'b1000: result = a >> b[4:0]; // right shift
+        4'b1001: result = $signed(a) >>> b[4:0]; // arithmetic right shift
         default: result = 32'b0; // Default case
     endcase
 
