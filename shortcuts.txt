@@ -1,11 +1,23 @@
-// verilator command: 
+// system verilog compile and run commands:
+
+// 1. verilator command: 
 
 verilator --binary -j 0 --trace -Irtl tb/alu_tb.sv rtl/alu.sv --top-module alu_tb -o sim_run 
 
-// run command: 
+// 2. run command: 
 
 ./obj_dir/sim_run
 
-// look at waves in GTKWave
+// 3. look at waves in GTKWave
+
+gtkwave sim/alu_tb_dump.vcd &
+
+// cocotb compile and run commands:
+
+//1. run cocotb test
+
+make
+
+// 2. look at waves in GTKWave
 
 gtkwave sim/alu_tb_dump.vcd &
