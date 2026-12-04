@@ -12,6 +12,10 @@ verilator --binary -j 0 --trace -Irtl tb/alu_tb.sv rtl/alu.sv --top-module alu_t
 
 gtkwave sim/alu_tb_dump.vcd &
 
+
+
+
+
 // cocotb compile and run commands:
 
 //1. run cocotb test
@@ -20,4 +24,4 @@ make
 
 // 2. look at waves in GTKWave
 
-gtkwave sim/alu_tb_dump.vcd &
+gtkwave dump.vcd &
