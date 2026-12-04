@@ -116,6 +116,6 @@ async def test_alu_behavior(dut):
 
     assert dut.result.value == 0b1110_0000_0000_0000_0000_0100_0000_0000, f"arithmetic right shift result is incorrect: {dut.a.value} >> {dut.b.value} gave result {dut.result.value}"
 
-
+    await Timer(10, "ns")
 
     dut._log.info("All tests passed!")
