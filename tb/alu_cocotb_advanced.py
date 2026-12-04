@@ -77,7 +77,7 @@ def alu_reference(a, b, op):
         return int(a < b) # convert this to int so we make it say 1 or 0
     
     elif op == 7:
-        return (a << (b & 0x1F) & mask) # using 0x1F to get last 5 bits of b, and then masking to ensure 32 bit result
+        return (a << (b & 0x1F)) & mask # using 0x1F to get last 5 bits of b, and then masking to ensure 32 bit result
     
     elif op == 8:
         return a >> (b & 0x1F)
