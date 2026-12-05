@@ -29,8 +29,10 @@ ALU - basic version implemented, basic tests in SystemVerilog and cocotb complet
 04/12/26 Next steps that were complete:
 - Look at setting up a software reference model in Python : software reference model set up 
 - Look at constrained random testing and reference model based verification and set this up in cocotb testbench : 1000 test constrained random testing made, ran and passed
-Working on RV32I integer register file next
+- Write RTL for RISC-V Register File
+Working on tests for RV32I register file next
 
 # Next steps
+- Make tests for register file
 - Consider directed testing of edge cases if time permits (important for verification) X
-- Write RTL for RISC-V Register File X
+- Work on next hardware/ state elements
